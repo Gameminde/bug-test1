@@ -1,0 +1,19 @@
+# Enviso endpoint.txt files
+# These contain captured traffic and should not be committed
+endpoint.txt
+realendpoint.txt
+*.burp
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Evidence logs (may contain sensitive data)
+evidence_log.csv
+evidence_log.json
+
+# IDE
+.vscode/
+.idea/
